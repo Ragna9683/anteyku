@@ -1,0 +1,122 @@
+.flavors {
+  --flavors-ink: #f8ebdf;
+  --flavors-muted: #f0d6cd;
+  background: #55252e;
+  color: var(--flavors-ink);
+}
+
+.flavors__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  grid-template-areas:
+    "heading heading"
+    "photo notes";
+  align-items: center;
+  column-gap: clamp(2.75rem, 8.8vw, 9.5rem);
+  max-inline-size: 90rem;
+  margin-inline: auto;
+  padding: clamp(4.4rem, 8.2vw, 8rem) var(--gutter) clamp(4.5rem, 8.6vw, 8.5rem);
+}
+
+.flavors h2 {
+  grid-area: heading;
+  margin: 0 0 clamp(1.75rem, 4vw, 4.25rem);
+  font: 500 clamp(3.7rem, 8.3vw, 8rem)/.87 var(--display);
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+
+.flavors__photo {
+  grid-area: photo;
+  min-inline-size: 0;
+  margin: 0;
+}
+
+.flavors__photo video {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1.4;
+  background: #151a13;
+  object-fit: cover;
+  object-position: 50% 48%;
+}
+
+.flavors__photo figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem .75rem;
+  margin-block-start: .75rem;
+  color: var(--flavors-muted);
+  font: 450 .8125rem/1.45 var(--sans);
+}
+
+.flavors__photo a:hover {
+  color: var(--flavors-ink);
+}
+
+.flavors__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .525rem;
+  min-block-size: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.flavors__toggle:hover {
+  color: var(--flavors-ink);
+}
+
+.flavors__toggle svg {
+  flex: none;
+}
+
+.flavors__toggle:not([data-playing]) .flavors__pause,
+.flavors__toggle[data-playing] .flavors__play {
+  display: none;
+}
+
+.flavors__notes {
+  grid-area: notes;
+  margin: 0;
+}
+
+.flavors__notes div + div {
+  margin-block-start: clamp(1.5rem, 3.4vw, 3rem);
+}
+
+.flavors__notes dt {
+  margin-block-end: .4rem;
+  font: 500 clamp(2.05rem, 3.45vw, 3.4rem)/.92 var(--display);
+  letter-spacing: -.025em;
+}
+
+.flavors__notes dd {
+  max-inline-size: 35ch;
+  margin: 0;
+  color: var(--flavors-muted);
+  font: 400 clamp(1rem, 1.25vw, 1.125rem)/1.56 var(--sans);
+  text-wrap: pretty;
+}
+
+@media (max-width: 43rem) {
+  .flavors__layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "heading" "photo" "notes";
+    padding-block: 4.25rem;
+  }
+
+  .flavors h2 {
+    font-size: clamp(3.35rem, 12vw, 5.25rem);
+  }
+
+  .flavors__photo {
+    margin-block-end: 2.4rem;
+  }
+}

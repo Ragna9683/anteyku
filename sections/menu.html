@@ -1,0 +1,108 @@
+<section class="ante-menu" id="menu" aria-labelledby="menu-heading">
+  <div class="ante-menu__shell">
+    <header class="ante-menu__intro">
+      <h2 id="menu-heading">Karta menu</h2>
+      <p>Japońskie desery, sando na puszystym shokupanie i kawa parzona na miejscu.</p>
+    </header>
+
+    <div class="ante-menu__food">
+      <figure class="ante-menu__photograph">
+        <div class="ante-menu__plate" id="menu-plate">
+          <img data-menu-image="matcha" src="./assets/real/menu-matcha.webp" alt="Tiramisu posypane matchą na czarnej ceramicznej zastawie" loading="lazy" decoding="async" width="1280" height="853">
+          <img data-menu-image="cheesecake" src="./assets/real/menu-cheesecake.webp" alt="Kawałek puszystego japońskiego sernika ze świeżymi owocami" loading="lazy" decoding="async" hidden>
+          <img data-menu-image="dorayaki" src="./assets/real/menu-dorayaki.webp" alt="Przekrojone dorayaki z nadzieniem z czerwonej fasoli" loading="lazy" decoding="async" hidden>
+          <img data-menu-image="cookie" src="./assets/real/menu-cookie.webp" alt="Łamane ciastko z kawałkami czekolady" loading="lazy" decoding="async" hidden>
+          <img data-menu-image="tamago" src="./assets/real/menu-tamago.webp" alt="Sando z jajkiem podane na japońskim chlebie mlecznym" loading="lazy" decoding="async" hidden>
+          <img data-menu-image="teriyaki" src="./assets/real/menu-teriyaki.webp" alt="Przekrojona kanapka sando z kurczakiem teriyaki" loading="lazy" decoding="async" hidden>
+        </div>
+        <figcaption class="ante-menu__caption">
+          <span class="ante-menu__photo-name" data-menu-caption>Matcha tiramisu</span>
+          <details class="ante-menu__credits">
+            <summary>Autorzy zdjęć</summary>
+            <ul>
+              <li>Matcha tiramisu — <a href="https://commons.wikimedia.org/wiki/File:Matcha_tiramisu.jpg">Gzzz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+              <li>Sernik japoński — <a href="https://www.pexels.com/photo/close-up-photo-of-a-slice-of-cheesecake-beside-raspberry-fruits-8029751/">Wendy Laplume</a>, <a href="https://www.pexels.com/license/">Pexels License</a></li>
+              <li>Dorayaki — <a href="https://commons.wikimedia.org/wiki/File:Dorayaki_(54091920195).jpg">Choo Yut Shing</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+              <li>Ciastko czekoladowe — <a href="https://www.pexels.com/photo/a-close-up-shot-of-chocolate-chip-cookies-14133096/">Marcia Salido</a>, <a href="https://www.pexels.com/license/">Pexels License</a></li>
+              <li>Tamago sando — <a href="https://commons.wikimedia.org/wiki/File:Tamagosando02.jpg">Kumiko Korezumi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+              <li>Kurczak teriyaki sando — <a href="https://commons.wikimedia.org/wiki/File:Feeling%2B_teriyaki_chicken_sando_sandwich.jpg">Vincent60030</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+            </ul>
+            <p>Fotografie w WebP, kadrowane na stronie.</p>
+          </details>
+        </figcaption>
+      </figure>
+
+      <div class="ante-menu__dishes">
+        <h3>Desery i sando</h3>
+        <ul class="ante-menu__items">
+          <li>
+            <button class="ante-menu__dish" type="button" data-menu-dish="matcha" aria-pressed="true" aria-controls="menu-plate" disabled>
+              <span data-menu-name>Matcha tiramisu</span><span class="ante-menu__price">28 zł</span>
+            </button>
+            <p>Biszkopty nasączone matchą, mascarpone, biała czekolada.</p>
+          </li>
+          <li>
+            <button class="ante-menu__dish" type="button" data-menu-dish="cheesecake" aria-pressed="false" aria-controls="menu-plate" disabled>
+              <span data-menu-name>Sernik japoński</span><span class="ante-menu__price">26 zł</span>
+            </button>
+            <p>Delikatny sernik na ubitej pianie, owoce sezonowe.</p>
+          </li>
+          <li>
+            <button class="ante-menu__dish" type="button" data-menu-dish="dorayaki" aria-pressed="false" aria-controls="menu-plate" disabled>
+              <span data-menu-name>Dorayaki</span><span class="ante-menu__price">19 zł</span>
+            </button>
+            <p>Miodowe placuszki, słodka pasta z fasoli azuki.</p>
+          </li>
+          <li>
+            <button class="ante-menu__dish" type="button" data-menu-dish="cookie" aria-pressed="false" aria-controls="menu-plate" disabled>
+              <span data-menu-name>Ciastko czekoladowe</span><span class="ante-menu__price">15 zł</span>
+            </button>
+            <p>Palone masło, gorzka czekolada, płatki soli morskiej.</p>
+          </li>
+          <li>
+            <button class="ante-menu__dish" type="button" data-menu-dish="tamago" aria-pressed="false" aria-controls="menu-plate" disabled>
+              <span data-menu-name>Tamago sando</span><span class="ante-menu__price">29 zł</span>
+            </button>
+            <p>Chleb mleczny shokupan, jajka, japoński majonez.</p>
+          </li>
+          <li>
+            <button class="ante-menu__dish" type="button" data-menu-dish="teriyaki" aria-pressed="false" aria-controls="menu-plate" disabled>
+              <span data-menu-name>Kurczak teriyaki sando</span><span class="ante-menu__price">33 zł</span>
+            </button>
+            <p>Shokupan, kurczak w glazurze teriyaki, chrupiąca kapusta.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ante-menu__bar">
+      <h3>Kawa i herbata</h3>
+      <dl class="ante-menu__drinks">
+        <div>
+          <dt>Nocna zmiana <span>24 zł</span></dt>
+          <dd>Espresso, czarny sezam, mleko.</dd>
+        </div>
+        <div>
+          <dt>Espresso <span>11 zł</span></dt>
+          <dd>Krótki, intensywny napar z arabiki.</dd>
+        </div>
+        <div>
+          <dt>Flat white <span>18 zł</span></dt>
+          <dd>Podwójne espresso i aksamitne mleko.</dd>
+        </div>
+        <div>
+          <dt>Przelew V60 <span>19 zł</span></dt>
+          <dd>Ręcznie parzona kawa z ziaren single origin.</dd>
+        </div>
+        <div>
+          <dt>Matcha latte <span>22 zł</span></dt>
+          <dd>Zielona herbata matcha i mleko.</dd>
+        </div>
+        <div>
+          <dt>Cold brew z yuzu <span>23 zł</span></dt>
+          <dd>Kawa parzona na zimno, sok z yuzu i lód.</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
